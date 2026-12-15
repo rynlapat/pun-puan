@@ -1,0 +1,27 @@
+{
+  "name": "@pun-puan/server",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/main.ts",
+    "build": "tsc --noEmit && esbuild src/main.ts --bundle --platform=node --format=esm --target=node22 --packages=external --alias:@pun-puan/shared=../shared/src/index.ts --outfile=dist/main.js",
+    "start": "node dist/main.js",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@hono/node-server": "^2",
+    "@pun-puan/shared": "*",
+    "better-sqlite3": "^12",
+    "hono": "^4"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7",
+    "@types/node": "^22",
+    "esbuild": "^0.25",
+    "tsx": "^4",
+    "typescript": "^5.9",
+    "vitest": "^5"
+  }
+}

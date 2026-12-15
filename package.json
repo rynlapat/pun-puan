@@ -1,0 +1,14 @@
+{
+  "name": "pun-puan",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "workspaces": ["shared", "server", "web"],
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "npm run build -w web && npm run build -w server",
+    "start": "npm start -w server",
+    "test": "npm test -w shared && npm test -w server && npm test -w web",
+    "check": "npm run typecheck -w shared && npm run typecheck -w server && npm run check -w web"
+  }
+}

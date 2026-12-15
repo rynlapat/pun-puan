@@ -1,0 +1,11 @@
+:root {
+  --font: "Sukhumvit Set", "Thonburi", "Noto Sans Thai", sans-serif;
+  --font-emoji: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji";
+  --ink: #2B2D42; --ink-soft: #5C5F7A; --cream: #FFF8EE; --panel: rgba(255, 252, 246, 0.86);
+  --mango: #FFB627; --strawberry: #FF5D73; --mint: #3DDC97; --berry: #5B5FEF; --coin: #F5B700;
+  --radius: 20px; --blur: blur(12px);
+  --shadow: 0 12px 32px rgba(43, 45, 66, 0.18), 0 2px 6px rgba(43, 45, 66, 0.12);
+}
+html, body { margin: 0; height: 100%; overflow: hidden; background: #FDE9D9; color: var(--ink); font-family: var(--font); }
+.flag { font-family: var(--font-emoji), var(--font); }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; } }
